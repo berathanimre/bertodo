@@ -1,0 +1,2 @@
+-keep class com.dexterous.flutterlocalnotifications.models.** { *; }
+-keep class com.example.bertodo.** { *; }
